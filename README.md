@@ -4,7 +4,7 @@
 
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=00E7FF&center=true&vCenter=true&width=900&lines=Backend+Developer;Cloud+%26+DevOps+Enthusiast;System+Design+Learner;Building+Scalable+Healthcare+Solutions;Always+Learning+Something+New" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=00E7FF&center=true&vCenter=true&width=900&lines=Backend+Developer;AWS+Certified+Cloud+Practitioner;Seeking+Software+Engineering+Internships;System+Design+Learner;Building+Scalable+Healthcare+Solutions" alt="Typing animation"/>
 </p>
 
 <p align="center">
@@ -22,33 +22,38 @@
 
 ## 👋 About Me
 
-I'm **Chaitanya**, a backend developer who enjoys designing reliable, scalable systems. I'm currently growing into cloud infrastructure and distributed systems, with a focus on building technology for healthcare.
+I'm **Chaitanya**, a backend developer who enjoys designing reliable, scalable systems. I'm an **AWS Certified Cloud Practitioner**, growing into cloud infrastructure and distributed systems, with a focus on building technology for healthcare. I'm currently looking for a software engineering internship.
 
 | | |
 |:--|:--|
 | 🎓 **Education** | B.Tech in Computer Engineering |
 | 💼 **Role** | Backend Developer · Cloud Enthusiast · System Design Learner |
+| 🔎 **Open to** | Internships in Backend, Cloud and Software Engineering |
 | 🎯 **Current Focus** | Distributed Systems · Cloud Infrastructure · Backend Architecture · Healthcare Technology |
-| 🌱 **Learning** | Kubernetes · AWS · Microservices · System Design |
+| 🌱 **Learning** | Kubernetes · Terraform · Microservices · System Design |
 
 ## ⚡ Tech Stack
 
 | | |
 |:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=java,cpp,python,js,ts" alt="Languages"/> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,cpp,python,js,ts,rust" alt="Languages"/> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,figma" alt="Frontend"/> |
 | **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,express,graphql" alt="Backend and APIs"/> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" alt="Databases"/> |
-| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,linux" alt="DevOps"/> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=aws,docker,linux" alt="Cloud and DevOps"/> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Tools"/> |
+
+## 🏆 Certifications
+
+<img src="https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner"/>
 
 ## 🚀 Featured Projects
 
 | Project | Description |
 |:--|:--|
+| 🖥️ **[DevBar](https://github.com/chaitanyabhujbal912006-afk/devbar)** | Lightweight system tray app that monitors your dev environment: disk space, Git repos, Docker containers, active ports, `.env` security and dependencies. Built with Rust + Tauri v2 |
 | 🤖 **SnapstudioAI** | AI-powered image editing platform |
 | 🛡️ **ReachGuard** | Smart safety and security platform |
-| 🎓 **Navonmesh 2026** | Official website of the technical fest |
 | 📈 **NiveshLoop** | Stock market learning platform with trading simulation |
 
 ➡️ [See all repositories](https://github.com/chaitanyabhujbal912006-afk?tab=repositories)
@@ -61,16 +66,17 @@ I'm **Chaitanya**, a backend developer who enjoys designing reliable, scalable s
 
 ## 📌 Current Goals
 
+- [x] Earn an AWS certification (AWS Certified Cloud Practitioner ✅)
+- [ ] Land a software engineering internship
 - [ ] Master backend development
-- [ ] Earn an AWS certification
 - [ ] Learn advanced system design
-- [ ] Build AI-powered products
+- [x] Build AI-powered products
 - [ ] Contribute to open source
 
 ## 📚 Currently Exploring
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=kubernetes,aws,terraform,prometheus,grafana" alt="Currently exploring: Kubernetes, AWS, Terraform, Prometheus, Grafana"/>
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform,prometheus,grafana" alt="Currently exploring: Kubernetes, Terraform, Prometheus, Grafana"/>
 </p>
 
 ## 📫 Let's Connect
